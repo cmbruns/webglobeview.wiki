@@ -11,6 +11,8 @@ At that time I had had no substantial training in matrix algebra, so I did not u
 <a href="http://rotatingpenguin.com/globeview/pdpgv1.jpg">
 <img src="http://rotatingpenguin.com/globeview/pdpgv1.jpg" alt="pdpgv1" width="200px">
 
+These images are scanned from old, yellowed thermal prints.
+
 ### 1987 - Amiga version
 In 1987 I collaborated with Paul Ostrowski in writing a series of computer graphics applications. Among these was yet another cartography program. Paul and I greatly reinforced one another's programming skills, and we spent weeks picking over the code, making minor improvements. That's the way programming was done back in those days. The raster display of the Amiga was of high enough resolution to make nice images of the earth's surface. We even made a stereoscopic version, which would display 3D images of the earth using anaglyph (red/blue) stereo glasses. The program was written in AmigaBasic. An image of the earth's surface was rendered in about 15 seconds.
 
