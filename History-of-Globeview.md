@@ -37,5 +37,14 @@ Start by setting the GLOBEDATA environment variable to the location of the "ciam
 
 Use the main (left) mouse button to rotate the earth. Use the menu (right) button to zoom in and out. Use the middle button to rotate about the Z-axis (unless the "North Always up" option is selected). Open new geographical data files using the File/Open menu option. Select which data are being displayed by selecting the View/Map Files menu option.
 
-### 2000 - Java version
+<a href="https://camo.githubusercontent.com/c8d3d6b1661dfa7c9639ddc5afe8eb56d7a34d90/687474703a2f2f726f746174696e6770656e6775696e2e636f6d2f676c6f6265766965772f6776312e676966">
+<img src="https://camo.githubusercontent.com/c8d3d6b1661dfa7c9639ddc5afe8eb56d7a34d90/687474703a2f2f726f746174696e6770656e6775696e2e636f6d2f676c6f6265766965772f6776312e676966" alt="gv1" height="100px">
+<a href="https://camo.githubusercontent.com/aaa8764383a010588f87b450e5a2563439271f6e/687474703a2f2f726f746174696e6770656e6775696e2e636f6d2f676c6f6265766965772f6776322e676966">
+<img src="https://camo.githubusercontent.com/aaa8764383a010588f87b450e5a2563439271f6e/687474703a2f2f726f746174696e6770656e6775696e2e636f6d2f676c6f6265766965772f6776322e676966" alt="gv2" height="100px">
+<a href="https://camo.githubusercontent.com/89b28538b192373f21d5d3356706f4f23a0d5f4c/687474703a2f2f726f746174696e6770656e6775696e2e636f6d2f676c6f6265766965772f6776355f3530302e676966">
+<img src="https://camo.githubusercontent.com/89b28538b192373f21d5d3356706f4f23a0d5f4c/687474703a2f2f726f746174696e6770656e6775696e2e636f6d2f676c6f6265766965772f6776355f3530302e676966" alt="gv5_500" height="100px">
+<a href="https://camo.githubusercontent.com/246462b338843adf51baaee85dc803599f6505de/687474703a2f2f726f746174696e6770656e6775696e2e636f6d2f676c6f6265766965772f6776332e676966">
+<img src="https://camo.githubusercontent.com/246462b338843adf51baaee85dc803599f6505de/687474703a2f2f726f746174696e6770656e6775696e2e636f6d2f676c6f6265766965772f6776332e676966" alt="gv3" height="100px">
 
+### 2000 - Java version
+<img src="https://camo.githubusercontent.com/917fa92fade1c7f368a11cd739fd04317b005915/687474703a2f2f726f746174696e6770656e6775696e2e636f6d2f676c6f6265766965772f6f7274686f67726170686963312e6a7067" alt="Java" height="100px">
