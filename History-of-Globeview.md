@@ -8,8 +8,22 @@ I generated map data by tracing maps from atlases onto acetate sheets. I then pa
 
 At that time I had had no substantial training in matrix algebra, so I did not use any matrix operations to simplify the transformations necessary to draw the maps. Essentially I used the algebra, geometry, and trigonometry I had learned in high school, generating explicit expressions for each of the spatial coordinate calculations. A fellow student who was working on a similar project was impressed with my results and asked for my help with some of his computations. He had his work written out in standard matrix notation, but I was unable to help him because I could not understand matrix algebra at that time.
 
-<a href="http://rotatingpenguin.com/globeview/pdpgv1.jpg">
-<img src="http://rotatingpenguin.com/globeview/pdpgv1.jpg" alt="pdpgv1" width="200px">
+<a href="https://camo.githubusercontent.com/8b46f058de61d0c495b4a468678a1b383b6e0db9/687474703a2f2f726f746174696e6770656e6775696e2e636f6d2f676c6f6265766965772f7064706776312e6a7067">
+<img src="https://camo.githubusercontent.com/8b46f058de61d0c495b4a468678a1b383b6e0db9/687474703a2f2f726f746174696e6770656e6775696e2e636f6d2f676c6f6265766965772f7064706776312e6a7067" alt="pdpgv1" height="100px">
+<a href="https://camo.githubusercontent.com/ba034c2098f3ae7034b9fb79c21d2bfaa08ae106/687474703a2f2f726f746174696e6770656e6775696e2e636f6d2f676c6f6265766965772f7064706776322e6a7067">
+<img src="https://camo.githubusercontent.com/ba034c2098f3ae7034b9fb79c21d2bfaa08ae106/687474703a2f2f726f746174696e6770656e6775696e2e636f6d2f676c6f6265766965772f7064706776322e6a7067" alt="pdpgv2" height="100px">
+<a href="https://camo.githubusercontent.com/4852c7e93113e9d030a9621ce2d807edc4389f81/687474703a2f2f726f746174696e6770656e6775696e2e636f6d2f676c6f6265766965772f7064706776332e6a7067">
+<img src="https://camo.githubusercontent.com/4852c7e93113e9d030a9621ce2d807edc4389f81/687474703a2f2f726f746174696e6770656e6775696e2e636f6d2f676c6f6265766965772f7064706776332e6a7067" alt="pdpgv3" height="100px">
+<a href="https://camo.githubusercontent.com/f3721a140decad6f3c15011ae828ebdffc518e9f/687474703a2f2f726f746174696e6770656e6775696e2e636f6d2f676c6f6265766965772f7064706776342e6a7067">
+<img src="https://camo.githubusercontent.com/f3721a140decad6f3c15011ae828ebdffc518e9f/687474703a2f2f726f746174696e6770656e6775696e2e636f6d2f676c6f6265766965772f7064706776342e6a7067" alt="pdpgv4" height="100px">
+<a href="https://camo.githubusercontent.com/c96c35fe67bd5a289005259e3a13557eb09a89fe/687474703a2f2f726f746174696e6770656e6775696e2e636f6d2f676c6f6265766965772f7064706776352e6a7067">
+<img src="https://camo.githubusercontent.com/c96c35fe67bd5a289005259e3a13557eb09a89fe/687474703a2f2f726f746174696e6770656e6775696e2e636f6d2f676c6f6265766965772f7064706776352e6a7067" alt="pdpgv5" height="100px">
+<a href="https://camo.githubusercontent.com/e33021214556c2e8cf7d2055845bbd5157959c4f/687474703a2f2f726f746174696e6770656e6775696e2e636f6d2f676c6f6265766965772f7064706776362e6a7067">
+<img src="https://camo.githubusercontent.com/e33021214556c2e8cf7d2055845bbd5157959c4f/687474703a2f2f726f746174696e6770656e6775696e2e636f6d2f676c6f6265766965772f7064706776362e6a7067" alt="pdpgv6" height="100px">
+<a href="https://camo.githubusercontent.com/85b5d5cc8298eb3307623c81187391ac791aaa57/687474703a2f2f726f746174696e6770656e6775696e2e636f6d2f676c6f6265766965772f7064706776372e6a7067">
+<img src="https://camo.githubusercontent.com/85b5d5cc8298eb3307623c81187391ac791aaa57/687474703a2f2f726f746174696e6770656e6775696e2e636f6d2f676c6f6265766965772f7064706776372e6a7067" alt="pdpgv7" height="100px">
+<a href="https://camo.githubusercontent.com/5ca1523cd286d16b56087a8793cbc652e3b6bf64/687474703a2f2f726f746174696e6770656e6775696e2e636f6d2f676c6f6265766965772f7064706776382e6a7067">
+<img src="https://camo.githubusercontent.com/5ca1523cd286d16b56087a8793cbc652e3b6bf64/687474703a2f2f726f746174696e6770656e6775696e2e636f6d2f676c6f6265766965772f7064706776382e6a7067" alt="pdpgv8" height="100px">
 
 These images are scanned from old, yellowed thermal prints.
 
