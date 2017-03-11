@@ -1,4 +1,4 @@
-When browsing different projections in GlobeView, the scale, orientation, and shape of the central point on the map will remain the same. For sufficiently small areas (high zoom level), all the projections will look the same. Viewing large regions of the earth's surface, on the other hand, reveals dramatic differences between the projections.
+When browsing different projections in Globeview, the scale, orientation, and shape of the central point on the map will remain the same. For sufficiently small areas (high zoom level), all the projections will look the same. Viewing large regions of the earth's surface, on the other hand, reveals dramatic differences between the projections.
 
 ---
 
