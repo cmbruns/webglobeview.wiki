@@ -1,0 +1,4 @@
+- Create a git tag like 'globeview5.0.0'
+- Write release notes
+- Move issues in UpcomingRelease milestone to wherever they now belong
+- Move issues from Subsequent release milestone to UpcomingRelease
